@@ -1,0 +1,44 @@
+= Instalação
+
+Essencialmente, o jogo necessita das bibliotecas *_SFML_* e *_Ncurses_* instaladas na máquina. Além do compilador _g++_ e do build _make_.
+
+* https://www.sfml-dev.org/download.php[SFML]
+* https://gcc.gnu.org/install/[G++]
+
+#### Make
+Para Debian/Ubuntu Linux:
+```bash
+sudo apt install make
+```
+Para Fedora Linux 22.x+:
+```bash
+sudo dnf install make
+```
+
+#### Ncurses
+
+Para Debian/Ubuntu Linux:
+```bash
+sudo apt-get install libncurses5-dev libncursesw5-dev
+```
+
+Para CentOS/RHEL/Scientific Linux 6.x/7.x+ and Fedora Linux 21 ou inferior:
+```bash
+sudo yum install ncurses-devel
+```
+Para Fedora Linux 22.x+:
+```bash
+sudo dnf install ncurses-devel
+```
+
+### Compilação
+Na pasta do projeto execute:
+```bash
+make
+```
+
+### Executar
+Para iniciar o jogo rode no terminal o seguinte comando após a compilação:
+```bash
+./main
+```
